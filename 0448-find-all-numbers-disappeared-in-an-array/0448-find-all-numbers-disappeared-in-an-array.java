@@ -27,8 +27,8 @@ class Solution {
         return list;
     }
     void swap(int[] nums,int a,int b){
-        int temp=nums[a];
-        nums[a]=nums[b];
-        nums[b]=temp;
+        nums[a]=nums[a]+nums[b];
+        nums[b]=nums[a]-nums[b];
+        nums[a]=nums[a]-nums[b];
     }
 }
