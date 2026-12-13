@@ -29,6 +29,7 @@ MIT (solutions only — problem statements belong to their respective platforms)
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0041-first-missing-positive](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0066-plus-one](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0119-pascals-triangle-ii](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
@@ -260,6 +261,7 @@ MIT (solutions only — problem statements belong to their respective platforms)
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0202-happy-number](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
