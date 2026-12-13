@@ -1,11 +1,5 @@
 class Solution {
     public boolean isPowerOfTwo(int n) {
-        double num=1;
-        while(num<=n){
-            if(num==n)
-               return true;
-            num *=2;
-        }
-        return false;
+        return n>0 && (n & (n-1)) == 0;
     }
 }
