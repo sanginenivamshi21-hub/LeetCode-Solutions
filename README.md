@@ -43,6 +43,7 @@ MIT (solutions only — problem statements belong to their respective platforms)
 | [0350-intersection-of-two-arrays-ii](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0645-set-mismatch) |
 | [0724-find-pivot-index](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -269,6 +270,7 @@ MIT (solutions only — problem statements belong to their respective platforms)
 | [0387-first-unique-character-in-a-string](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0645-set-mismatch) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/2206-divide-array-into-equal-pairs) |
@@ -382,4 +384,12 @@ MIT (solutions only — problem statements belong to their respective platforms)
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+## Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
