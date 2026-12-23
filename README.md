@@ -239,6 +239,7 @@ MIT (solutions only — problem statements belong to their respective platforms)
 | [0645-set-mismatch](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0645-set-mismatch) |
 | [0693-binary-number-with-alternating-bits](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [0868-binary-gap](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0868-binary-gap) |
 | [1486-xor-operation-in-an-array](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
