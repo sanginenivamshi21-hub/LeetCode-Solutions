@@ -116,6 +116,7 @@ MIT (solutions only — problem statements belong to their respective platforms)
 | [0231-power-of-two](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
@@ -418,4 +419,24 @@ MIT (solutions only — problem statements belong to their respective platforms)
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
