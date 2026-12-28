@@ -28,6 +28,7 @@ MIT (solutions only — problem statements belong to their respective platforms)
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
@@ -180,6 +181,7 @@ MIT (solutions only — problem statements belong to their respective platforms)
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0038-count-and-say](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0067-add-binary) |
@@ -439,4 +441,8 @@ MIT (solutions only — problem statements belong to their respective platforms)
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
