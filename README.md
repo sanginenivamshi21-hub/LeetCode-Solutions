@@ -151,6 +151,7 @@ MIT (solutions only — problem statements belong to their respective platforms)
 | [3345-smallest-divisible-digit-product-i](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/3908-valid-digit-number) |
 ## Enumeration
 |  |
@@ -196,6 +197,7 @@ MIT (solutions only — problem statements belong to their respective platforms)
 | [2864-maximum-odd-binary-number](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/2864-maximum-odd-binary-number) |
 | [2942-find-words-containing-character](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/2942-find-words-containing-character) |
 | [3146-permutation-difference-between-two-strings](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/3146-permutation-difference-between-two-strings) |
+| [3894-traffic-signal-color](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -269,6 +271,7 @@ MIT (solutions only — problem statements belong to their respective platforms)
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3701-compute-alternating-sum](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/3701-compute-alternating-sum) |
+| [3894-traffic-signal-color](https://github.com/sanginenivamshi21-hub/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
